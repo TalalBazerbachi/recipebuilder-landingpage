@@ -3,6 +3,7 @@ import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import TrustPillars from "@/components/TrustPillars";
+import GuideLinks from "@/components/GuideLinks";
 import { guarantee, GUARANTEE_ANCHOR } from "@/data/guarantee";
 import {
   ArrowRight,
@@ -370,6 +371,16 @@ export default function FoodLabelingPage() {
             </div>
           </div>
         </section>
+
+        <GuideLinks
+          eyebrow="Labeling Guides"
+          heading="Read the Rules Behind the Label"
+          slugs={[
+            "arabic-food-label-requirements",
+            "uae-food-labeling-requirements-2026",
+            "front-of-pack-nutrition-labels-gcc-guide",
+          ]}
+        />
 
         {/* Approval Guarantee: the ads promise this, so its full terms live here */}
         <section id={GUARANTEE_ANCHOR} className="py-24 scroll-mt-20 bg-primary-light/40">

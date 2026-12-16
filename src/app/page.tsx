@@ -11,6 +11,7 @@ import Comparison from "@/components/Comparison";
 import Pricing from "@/components/Pricing";
 import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
+import GuideLinks from "@/components/GuideLinks";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 import { globalContent } from "@/data/global-content";
@@ -39,6 +40,13 @@ export default function Home() {
         <Pricing content={globalContent.pricing} />
         <Testimonials content={globalContent.testimonials} />
         <FAQ content={globalContent.faq} />
+        {/* Every blog post, newest first, so each one is linked from the homepage */}
+        <GuideLinks
+          eyebrow="Guides"
+          heading="Food Labeling and Compliance Guides"
+          intro="Guides to UAE and Saudi food rules: labels, product registration and Dubai school food."
+          surface
+        />
         <CTA />
       </main>
       <Footer content={globalContent.footer} />

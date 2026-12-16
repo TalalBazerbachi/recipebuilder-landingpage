@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import GuideLinks from "@/components/GuideLinks";
 import { comparePages } from "@/data/compare-content";
 import { ArrowRight, CheckCircle, ChevronRight, Layers } from "lucide-react";
 
@@ -284,6 +285,16 @@ export default function ComparePage() {
             </ul>
           </div>
         </section>
+
+        <GuideLinks
+          eyebrow="Guides"
+          heading="Know the GCC Rules Before You Compare Tools"
+          slugs={[
+            "arabic-food-label-requirements",
+            "uae-food-labeling-requirements-2026",
+            "dubai-municipality-montaji-food-registration",
+          ]}
+        />
 
         {/* Bottom CTA */}
         <section className="py-24 bg-surface">
