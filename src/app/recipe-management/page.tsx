@@ -3,6 +3,7 @@ import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import TrustPillars from "@/components/TrustPillars";
+import GuideLinks from "@/components/GuideLinks";
 import {
   ArrowRight,
   BookOpen,
@@ -532,6 +533,16 @@ export default function RecipeManagementPage() {
             </div>
           </div>
         </section>
+
+        <GuideLinks
+          eyebrow="Guides for Caterers"
+          heading="Dubai School Food Rules for Caterers"
+          slugs={[
+            "dubai-municipality-school-food-requirements-caterers-guide",
+            "nutri-check-dubai-school-canteen-compliance-guide",
+            "smart-food-choices-system-dubai-school-canteen",
+          ]}
+        />
 
         <TrustPillars />
 

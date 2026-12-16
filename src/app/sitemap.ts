@@ -7,12 +7,12 @@ import { comparePages } from "@/data/compare-content";
 // to have been updated on the build date and causes Google to ignore
 // lastmod entirely as an untrustworthy signal.
 const ROUTE_LAST_MODIFIED: Record<string, string> = {
-  "/": "2026-09-14",
+  "/": "2026-12-16",
   "/blog": "2026-11-10",
-  "/compare": "2026-09-14",
+  "/compare": "2026-12-16",
   "/about": "2026-09-14",
-  "/food-labeling": "2026-09-14",
-  "/recipe-management": "2026-09-14",
+  "/food-labeling": "2026-12-16",
+  "/recipe-management": "2026-12-16",
   "/cost-tracking": "2026-09-14",
 };
 
